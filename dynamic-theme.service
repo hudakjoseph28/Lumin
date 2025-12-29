@@ -1,0 +1,16 @@
+[Unit]
+Description=Dynamic Theme Engine - Automatic theming from wallpapers
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -m dynamic_theme.main
+Restart=on-failure
+RestartSec=5
+Environment="DISPLAY=:0"
+Environment="XAUTHORITY=%h/.Xauthority"
+
+[Install]
+WantedBy=default.target
+
+

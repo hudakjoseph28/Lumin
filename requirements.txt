@@ -1,0 +1,13 @@
+# Dynamic Theme Engine Dependencies
+
+# Image processing for color extraction
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Optional: Enhanced color extraction (alternative to basic implementation)
+# scikit-learn>=1.3.0  # For better k-means clustering if needed
+
+# Configuration and utilities
+# (Python stdlib: json, pathlib, logging, subprocess, threading, signal)
+
+
